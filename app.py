@@ -168,11 +168,10 @@ class RedactorApp(ctk.CTk):
 
         # Drop zone
         self.drop_zone = ctk.CTkFrame(
-            self.file_container, height=140, corner_radius=CORNER_FRAME,
+            self.file_container, corner_radius=CORNER_FRAME,
             fg_color=DROP_ZONE_BG, border_color=DROP_ZONE_BORDER, border_width=2,
         )
         self.drop_zone.pack(fill="x")
-        self.drop_zone.pack_propagate(False)
 
         ctk.CTkLabel(
             self.drop_zone, text="\u2191",
