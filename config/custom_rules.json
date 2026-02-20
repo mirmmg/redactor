@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "find": "Myriad",
+      "replace": "test",
+      "case_sensitive": false
+    }
+  ]
+}
